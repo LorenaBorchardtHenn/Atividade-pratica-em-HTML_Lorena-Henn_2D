@@ -1,4 +1,4 @@
-# Atividade-pratica-em-HTML_Lorena-Henn_2D
+# Atividade-3°Trimestre_Lorena-Henn_2D
 15 pontos
 <!doctype html>
 <html lang="pt-BR">
